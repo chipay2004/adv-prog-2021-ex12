@@ -1,0 +1,6 @@
+﻿  MessagesSender.cpp
+C:\Users\yanir\Desktop\Project12\ex2\MessagesSender.cpp(85,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\yanir\Desktop\Project12\ex2\MessagesSender.cpp(109,16): warning C4018: '<': signed/unsigned mismatch
+C:\Users\yanir\Desktop\Project12\ex2\MessagesSender.cpp(129,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\yanir\Desktop\Project12\ex2\MessagesSender.cpp(216,20): warning C4018: '<': signed/unsigned mismatch
+  ex2.vcxproj -> C:\Users\yanir\Desktop\Project12\Debug\ex2.exe
